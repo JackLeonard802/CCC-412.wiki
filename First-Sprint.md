@@ -25,11 +25,37 @@ The goal of this sprint is to expand on my forensic investigation abilities by u
 
 # Investigate FTK Imager
 
+FTK Imager is a program that can be used for image creation and analysis. It features a number of capabilities, some of which include:
 
+* Disk Imaging
+* Evidence Collection
+* File System Analysis
+* File Carving
+* Hash Verification
+* Command-Line Support
+
+While FTK Imager is a relatively simple application to use, it features some limited functionality that may take away from its usefulness in this project.
 
 # Investigate X-Ways Forensics
 
+X-Ways Forensics is a digital forensics suite, and can be used for a number of different forensic tasks. Some of its capabilities include:
 
+* disk imaging
+* file recovery
+* file analysis
+* data carving
+* metadata extraction
+* registry analysis
+* memory analysis
+* email analysis
+
+X-Ways forensics can also handle a number of difficult-to-work-with mediums, including:
+* encrypted files
+* damaged drives
+* reformatted drives
+* overwritten drives
+
+X-Ways is a much more powerful application than FTK Imager, however it is not as easy to use. That aside, I feel that it would lend itself more to the goals of my project than FTK Imager.
 
 # Investigate Volitility
 
