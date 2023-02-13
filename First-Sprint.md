@@ -45,3 +45,15 @@ The goal of this sprint is to expand on my forensic investigation abilities by u
 
 # Contact the Leahy Center about using the IoT lab
 
+## JTAG
+
+JTAG (Joint Test Action Group) is a standardized interface for testing and debugging digital circuits such as microprocessors, microcontrollers, and system-on-chip (SoC) devices. It allows access to the device's internal memory and peripheral registers, as well as control over the execution of the device's program.
+
+JTAG is commonly used in electronics engineering and computer hardware development to test and debug integrated circuits and devices. It is also used in the forensic examination of electronic devices to extract data and obtain information about the device's internal state.
+
+The JTAG interface is made up of a collection of test points on the device that can be accessed with a JTAG debugger or a JTAG emulator. These test points allow test probes to be inserted and used to control and monitor the device's operations.
+
+##  Chip-off
+
+Chip-off is a physical extraction method that involves removing the chip from the device and connecting it to a special interface.
+When the device is not operational, the data is encrypted, or the JTAG interface is not available or functional, chip-off is typically used. Physically removing the chip from the device takes more time and specialized equipment, but it may provide access to more complete or undamaged data.
