@@ -10,3 +10,38 @@ The goal of this sprint is to expand on my forensic investigation abilities by u
 * Investigate Rekall
 * Investigate device logs
 * Contact the Leahy Center about using the IoT lab
+
+# References
+
+https://www.volatilityfoundation.org/
+https://www.varonis.com/blog/how-to-use-volatility
+http://www.rekall-forensic.com/
+https://github.com/google/rekall
+https://www.jtag.com/jtag-boundary-scan-firmly-based-on-ieee-standards/
+https://www.xjtag.com/about-jtag/what-is-jtag/
+https://www.binary-intel.com/services/jtag-chip-off-forensics/chip-off_forensics/
+https://www.nist.gov/system/files/documents/2020/08/21/CFTT%20-%20JTAG%20and%20Chip-Off%202019.pdf
+
+
+# Investigate FTK Imager
+
+
+
+# Investigate X-Ways Forensics
+
+
+
+# Investigate Volitility
+
+
+
+# Investigate Rekall
+
+
+
+# Investigate device logs
+
+
+
+# Contact the Leahy Center about using the IoT lab
+
