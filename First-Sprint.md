@@ -57,3 +57,7 @@ The JTAG interface is made up of a collection of test points on the device that 
 
 Chip-off is a physical extraction method that involves removing the chip from the device and connecting it to a special interface.
 When the device is not operational, the data is encrypted, or the JTAG interface is not available or functional, chip-off is typically used. Physically removing the chip from the device takes more time and specialized equipment, but it may provide access to more complete or undamaged data.
+
+## Scheduling
+
+I was able to get in contact with the IoT Lead at the Leahy Center about setting up a time to enter the lab and discuss the services that they offer. However, I was unable to set up this time during the duration of this sprint. I am expecting to solidify a time for this during the second sprint.
