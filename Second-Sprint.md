@@ -1,0 +1,2 @@
+# Deliverable Statement
+The goal of this sprint is to expand on my forensic investigation abilities by using hardware extraction techniques to analyze the contents of IoT devices and assess their security. With the help of individuals at the Leahy Center, I will have access to a fully-fledged IoT lab that I can use to analyze the devices that I have on-hand. Additionally, I will have access to the resources and knowledge pool of the IoT department, which will help to quickly further my progress towards my end goal of assessing the risk that these devices pose to users.
