@@ -17,3 +17,9 @@ This week, I finalized my progress in this sprint. This involved scheduling a ti
 During my investigation into device logging, I found that the image I had on hand was not useful enough to provide any meaningful insight into the types of logs IoT devices may keep. This is because the image I had was an unused firmware image, and did not contain a location for logs to be stored as none had yet been generated. I will attempt to gather logs from another device during my next sprint for the same purpose.
 
 I have not yet solidified a meeting time with the IoT lab at the Leahy Center. However, I have gotten into contact with the IoT Lead, and will most likely schedule a time to meet in this coming week. From there, I will almost certainly have access to the tools and techniques from the lab at my disposal for this project.
+
+# Week 05
+
+This week was very productive, and served as an appropriate kickoff for the second sprint. The majority of what I accomplished this week took place in the IoT lab at the Leahy Center. On Friday, 2/17, I spent over an hour in the lab discussing the tools and techniques that are used by the analysts in the lab. The IoT Lead introduced me to tools like DB Browser and DCode. Additionally, we covered the use of hardware hacking techniques by examining a number of different PCBs, including some that are similar to those of devices I have in my possession.
+
+Another important concept that we discussed was the way in which IoT devices interact with mobile phones. Through the use of a jailbroken/rooted phone, one is able to access the data files for the apps that these devices use, and a great deal of user info can be extracted from these files through the use of tools like FTK imager. This coming week I will be spending more time in the lab and if all goes to plan I will be learning the specifics of hardware hacking and learning the practical applications of UART, JTAG, and Chip-off.
