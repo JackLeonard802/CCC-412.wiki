@@ -23,3 +23,14 @@ I have not yet solidified a meeting time with the IoT lab at the Leahy Center. H
 This week was very productive, and served as an appropriate kickoff for the second sprint. The majority of what I accomplished this week took place in the IoT lab at the Leahy Center. On Friday, 2/17, I spent over an hour in the lab discussing the tools and techniques that are used by the analysts in the lab. The IoT Lead introduced me to tools like DB Browser and DCode. Additionally, we covered the use of hardware hacking techniques by examining a number of different PCBs, including some that are similar to those of devices I have in my possession.
 
 Another important concept that we discussed was the way in which IoT devices interact with mobile phones. Through the use of a jailbroken/rooted phone, one is able to access the data files for the apps that these devices use, and a great deal of user info can be extracted from these files through the use of tools like FTK imager. This coming week I will be spending more time in the lab and if all goes to plan I will be learning the specifics of hardware hacking and learning the practical applications of UART, JTAG, and Chip-off.
+
+# Week 06
+
+Since I was unable to schedule a time to work in the IoT Lab this week, I mainly focused on reviewing the materials that were provided to me by the IoT lead at the Leahy Center. These mainly included books and Youtube videos directed at the subject of the practical applications of hardware hacking. One of the links I was given was to a video series which can be found here: https://www.youtube.com/watch?v=LSQf3iuluYo&list=PLoFdAHrZtKkhcd9k8ZcR4th8Q8PNOx7iU. This is essentially a step-by-step tutorial for hardware hacking, and contains a wealth of information that I can use for this project. Additionally, I was given a link to a conference that the Leahy Center conducted that discusses IoT security, and that can be found here: https://www.youtube.com/watch?v=qBZ-JSFA314.
+
+I was also given recommemndations for two books. I have briefly reviewed these, and they seem to be filled with information that will help me to answer any questions I have or resolve any issues that come up during my investigation. The books are as follows:
+
+* The IoT Hacker's Handbook: A Practical Guide to Hacking the Internet of Things, by Aditya Gupta
+* Practical IoT Hacking, by  Fotios Chantzis.
+
+Although I was unable to spend time in the IoT lab at the Leahy Center this week, I believe that it was still productive due to the time I was given to review the resources that we provided to me.
