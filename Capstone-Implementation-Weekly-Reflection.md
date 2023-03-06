@@ -34,3 +34,7 @@ I was also given recommemndations for two books. I have briefly reviewed these, 
 * Practical IoT Hacking, by  Fotios Chantzis.
 
 Although I was unable to spend time in the IoT lab at the Leahy Center this week, I believe that it was still productive due to the time I was given to review the resources that we provided to me.
+
+# Week 07
+
+This week was far less productive than I would have liked it to be. Due to scheduling conflicts, I was unable to spend any time in the Leahy Center IoT Lab. However, I was able to schedule a time this coming week to spend time there. This lab session will mainly be a hands-on hardware hacking tutorial, courtesy of the IoT lead. We will likely be using one of the devices that is at the Leahy Center already, and we will be covering UART, JTAG, and Chip-Off techniques to cover all bases and extract as much data as possible. I have finished reviewing the materials that were provided to me by the IoT Lead, and thus I have a solid foundation of knowledge for the coming sessions.
