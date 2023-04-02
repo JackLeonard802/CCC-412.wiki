@@ -42,3 +42,7 @@ This week was far less productive than I would have liked it to be. Due to sched
 # Week 09
 
 This week, I spent time investigating the I2C interface that can be found on PCBs. This is the interface that is used for testing on the Amazon Echo, and likely other Amazon products as well. If I can utilize this interface in my investigation, I may be able to save the time and effort it takes to utilize chip-off. Additionally, I started investigating the feasibility of using an Amazon Smart Plug in my project, and so far things seem to be looking up. If I can link the usage data between the Amazon Echo and Amazon Smart Plug, I will be able to gather some interesting data.
+
+# Week 10
+
+This week, I spent time jailbreaking an iPad and learning where the application data of the device is stored. I used a website called Phoenixpwn to obtain the jailbreak, then sideloaded it to the iPad. I was able to quickly download a feature to the iPad after this which enabled me to browse the entire filesystem of the device. After poking around, I found that the application data is stored in the location /var/mobile/Containers/Data/Application. However, it appears that the names of the apps are encoded, so it is taking a long time to find the applications I need to investigate. If I can get time in the IoT lab again this week, i should be able to ask the IoT Lead about this and see if he can offer any insight.
