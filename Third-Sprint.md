@@ -28,4 +28,4 @@ From initial investigations, it appears that the Amazon Smart plug will be a dev
 
 # Jailbreaking an IPad
 
-At my disposal, I have an IPad mini. I decided to jailbreak this device, as doing so allows root access to the internal filesystem of the device. I was able to d
+At my disposal, I have an IPad mini. I decided to jailbreak this device, as doing so allows root access to the internal filesystem of the device. I was able to download a third-party application on the device in order to accomplish this, and achieved an unteathered jailbreak, meaning that when the device restarts I lose root access. within the filesystem of the device, I was able to locate the directory where app data is stored. Unfortunately, it will take me a long time to parse through this data, mainly because the directories do not share the same name as their parent apps. However, I may be able to remove applications from the device and purge their data in order to save time in this area.
