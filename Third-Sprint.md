@@ -22,6 +22,10 @@ After spending more time in the IoT Lab, we concluded that we did not have the n
 
 As stated previously, I was able to disassemble the Amazon Echo device and access the internal components. However, myself and the IoT lead decided that it was risky to remove the chip of the Echo immediately without practice. We opted instead to use an older Echo device that was in the lab, and would also need chip off extraction. We were able to identify the chip that was used as a System on a Chip (SOC) with a quick Google search, and after manipulating the PCB to ensure that the chip was properly exposed, we attempted an extraction. To do this, we preheated the PBC to a very high temperature to warm the components, then used a heat gun to melt the solder attaching the pins of the SOC to the board. This did not work during the my time in the IoT lab, but fortunately the IoT lead was able to extract the chip at a later date. Unfortunately we were not able to analyze the contents of the device because we did not have the proper tools yet. The IoT Lab at the Leahy Center has an AllSocket eMMC153+eMMC169 Data Recovery tool. This is a modular system that allows the user to insert the SOC into the device, then plug it into the USB port on a computer. From there, the SOC can be imaged and analyzed. Unfortunately, the Leahy Center does not yet have the correct module in their inventory.
 
+![IMG_1717](https://user-images.githubusercontent.com/71239122/232163667-45b476d2-8682-40a6-b36d-fa404bf4999a.jpg)
+![IMG_1718](https://user-images.githubusercontent.com/71239122/232163674-e329ebc9-e9cc-4e10-8657-961121485563.jpg)
+
+
 # Smart Plug
 
 From initial investigations, it appears that the Amazon Smart plug will be a device that can provide a good deal of supplemental information for my research. By reviewing the FCC database, I was able to gain perspective on the internals of the device, and from what I understand it can be used for chip-off extraction. Given the interactions between the Amazon Echo and smart plug I discovered in the fall semester, I am curious as to the nature of the data stored within this device.
