@@ -68,6 +68,16 @@ After referencing the document containing the functions of the BGA connectors, w
 
 ![image (2)](https://user-images.githubusercontent.com/71239122/235025838-a3ac999a-cb59-45cd-a0a6-4c5f219694d5.png)
 
+### After identifying the proper contact points, we mounted the chip to the VR Table to attempt to interface with it
+
+![IMG_1891](https://user-images.githubusercontent.com/71239122/235086587-40a4b2c0-49ba-4835-bc18-297c69c06bb9.jpg)
+
+### Here is a magnified picture of the chip mounted on the VR table
+
+![IMG_1892](https://user-images.githubusercontent.com/71239122/235087015-a9a7f612-7344-4be1-837a-247743aa260b.jpg)
+
+Despite our best efforts, we were unable to extract any useful information from the chip. This is largely due to software errors associated with the Riff device. This is a device that probes the chip, and interprets the data received. Because of time constraints and a lack of other options that could have been viable for extracting data, we decided to abandon this facet of the project. That being said, I still learned quite a bit over the course of this hardware extraction, so I do not feel that my efforts were unrewarded.
+
 # Interface with Amazon Smart Plug
 
 Unfortunately due to time constraints, I was unable to perform any kind of interfacing with the Amazon Smart Plug. However, that did not stop me from making the most progress I could with the device. As it turns out, Amazon smart plugs are incredibly resilient, and they do not like to be opened up. We found this out the hard way in the lab, as it took us multiple sessions to make any significant progress with the device. We even tried tearing it apart with pliers, to no avail. We ended up resorting to taking a soldering iron cutting it open (in a very well ventilated environment), and this worked incredibly well. Here's a picture of the end result:
@@ -78,7 +88,16 @@ Of the limited investigation that I did surrounding this device, I found that th
 
 ![IMG_1879](https://user-images.githubusercontent.com/71239122/235038452-575930c3-4e3f-4e77-b3be-2406c2eff69e.jpg)
 
-Despite the efforts put into tearing down this device, I found that my efforts for this project could have been better placed trying to extract information from the Echo Dot. However, learning the physical architecture of this device has certainly helped me to understand its operation to an extent.
+Note the rightmost chip with 8 feet. This is a flash chip, and after the unsuccessful interfacing attempts with the Echo Dot, we decided that it would be worth our while to attempt to interface with this chip. The method we used did not require any soldering, and instead we were able to attach wires directly to the feet using miniature clamps. To interface with this setup, we attached the wires to a device called the Affinity Badge. This device allows for a few different interfacing methods, including UART, SPI, I2C, and JTAG. The method we used to attempt this was with SPI. Here are the results:
+
+## We blew it up
+
+![IMG_1900](https://user-images.githubusercontent.com/71239122/235090445-fc1fce4b-0c97-472a-a083-2ec13ec2e54a.jpg)
+
+So that happened. Turns out when you put the smart plug into an outlet when the SOC 8 chip is connected, it fries the Affinity Badge. Note the hole melted into the chip in the image above. Not our brightest move, but definitely a flashy one (literally).
+
+Jokes aside, this caused us to scrap this method of data extraction. As with the chip extraction on the Echo Dot, valuable lessons were learned here. on the plus side, I get to keep it as a Badge of honor (get it?).
+
 
 # Obtain data stored by Amazon
 
