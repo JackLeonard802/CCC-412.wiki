@@ -12,9 +12,58 @@ Being the final sprint of this milestone, I will be finishing my work with my Io
 
 # References
 
-
+* [SOC Datasheet](https://github.com/JackLeonard802/CCC-412/blob/main/221ball_j95q_50_v01m.pdf )
+* [Smart Plug Component Datasheet](https://www.diodes.com/assets/Datasheets/ABS20M.pdf)
+* [Another Smart Plug Component Datasheet](https://datasheet.lcsc.com/szlcsc/On-Bright-Elec-OB2222MCPA_C89629.pdf)
+* [3rd Gen Echo Dot FCC info](https://fccid.io/2AOAG-3668)
 
 # Interface with Amazon Echo
+
+Interfacing with the Amazon Echo proved to be a much more daunting task than originally expected. The original plan here was to extract the chip from the device, then use an eMMC reader to capture an image of the chip. However, we were unable to obtain the correct eMMC component in time for this project. Instead, we opted to investigate the I2C bus on the device.
+
+## I2C
+
+Using the I2C interface was very hands-on, and allowed me to get in some good practice with soldering. The essential idea behind the task was to solder wires to the pads of the interface on the PCB, then attach those pads to a USB head, then plug the device into a system to try to interface with it via the command line. Here in the picture below, you can see the USB heads that we were working with.
+
+![IMG_1872](https://user-images.githubusercontent.com/71239122/235029256-62dfb757-93f7-4341-9326-245952ea22bb.jpg)
+
+Note the VCC, D+, D-, and GND text on the PCB and their corresponding pins. These pins associate with power, data out, data in, and ground, respectively. I was required to solder the wires attached to the pins to their corresponding I2C pads on the PCB in order to get the USB connection to work. Here is an image of the PCB with two of these wires attached:
+
+![IMG_1873](https://user-images.githubusercontent.com/71239122/235029636-ad546fce-02ef-4234-9d8d-82eab7884de0.jpg)
+
+### Here is a close-up image of the wires attached to their pads:
+
+![IMG_1874](https://user-images.githubusercontent.com/71239122/235029676-b80bf4cf-be9e-4df4-ae75-08b68538e518.jpg)
+
+### Finally, here is the device wired up to the computer:
+
+![IMG_1877](https://user-images.githubusercontent.com/71239122/235029925-bd0c09d3-74a6-45f9-8408-86a806393d09.jpg)
+
+Now, I2C proved to be very finnicky. We tried a number of different methods, however we were entirely unable to get the USB device to be recognized by Windows. This meant that we would also be unable to mount the device as attachable storage in VMWare. All of the tools needed to analyze the device with this method were located on a Kali VM, so we had to scrap the idea (after more than an hour of trying to get it connected). However, the IoT Lead at the Leahy Center realized that there was another method of extraction that we could use in order to have some fruit from our labor.
+
+## Chip-Off
+
+After trying for hours with I2C, we decided that the best course of action would be to extract the SOC from the device. The plan here was to extract the chip from the PCB, then probe the BGA connectors using a nifty tool called the VR table. This would allow us to interface with the chip of the device, as the BGA connectors were all associated with different functions in the chip. Luckily, we were able to find a diagram and associated table of the BGA connectors on the chip before we began extraction. This allowed us to verify that it was actually possible to interface with the chip using this method, and it allowed us to formulate a loose plan regarding the steps we would take once the chip was extracted. The document containing the diagram and table of the chip can be found in my references section.
+
+The extraction of the chip went relatively smoothly. In order to extract the chip, we preheated the PCB by suspending it over a current of hot air (285 degrees Celsius) for about 15 minutes. After it was sufficiently heated, we doused the chip in flux and used a handheld heat gun to blast the chip with even hotter air (425 degrees Celsius). This effectively melted the solder on the chip and allowed us to remove it with tweezers. During the process, we had two worries:
+
+1. A major concern was that the chip would not budge. This worry became valid for a moment, as it took multiple attempts and half an hour of work to extract the chip. During many of the extraction attempts, the chip did not move at all. However, we were eventually able to remove it.
+2. The second major concern was dropping the chip. Given the temperature of the chip, if it was dropped immediately after extraction it would re-solder to the PCB, most likely in a location that would render it unusable. Thankfully, this did not happen, and the eventual extraction went smoothly.
+
+I did not attempt the chip extraction given the delicate nature of the techniques needed to be successful. However, below you can see an image of the IoT Lead extracting the chip successfully.
+
+![IMG_1883](https://user-images.githubusercontent.com/71239122/235034922-0a882c70-7696-4da0-a331-0cc88a738416.jpg)
+
+### After the extraction, we used some isopropyl alcohol and a toothbrush to clean the chip of the remaining flux:
+
+![IMG_1888](https://user-images.githubusercontent.com/71239122/235035579-518c247e-47aa-47bd-9483-cf92cf695f73.jpg)
+
+
+### And here is the chip:
+
+![IMG_1884](https://user-images.githubusercontent.com/71239122/235035307-00778daa-e34d-4091-aaa3-21df7e3ae738.jpg)
+
+After referencing the document containing the functions of the BGA connectors, we created a labeled image of the chip. Here you can see the DAT0 (data), CLK (clock), CMD (command), VCC (I/O power), VCCQ (core power), and VSS (ground) connectors, all of which needed to have contacts attached in order to interface with the chip.
 
 ![image (2)](https://user-images.githubusercontent.com/71239122/235025838-a3ac999a-cb59-45cd-a0a6-4c5f219694d5.png)
 
