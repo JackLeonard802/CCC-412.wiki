@@ -12,4 +12,23 @@ Being the final sprint of this milestone, I will be finishing my work with my Io
 
 # References
 
-#
+
+
+# Interface with Amazon Echo
+
+
+
+# Interface with Amazon Smart Plug
+
+
+
+# Obtain data stored by Amazon
+
+
+
+# Compile Findings
+
+
+
+# Analyze results from hardware hacking
+
