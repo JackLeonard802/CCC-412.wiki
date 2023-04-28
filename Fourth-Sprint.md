@@ -16,7 +16,7 @@ Being the final sprint of this milestone, I will be finishing my work with my Io
 
 # Interface with Amazon Echo
 
-
+![image (2)](https://user-images.githubusercontent.com/71239122/235025838-a3ac999a-cb59-45cd-a0a6-4c5f219694d5.png)
 
 # Interface with Amazon Smart Plug
 
