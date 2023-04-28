@@ -16,6 +16,7 @@ Being the final sprint of this milestone, I will be finishing my work with my Io
 * [Smart Plug Component Datasheet](https://www.diodes.com/assets/Datasheets/ABS20M.pdf)
 * [Another Smart Plug Component Datasheet](https://datasheet.lcsc.com/szlcsc/On-Bright-Elec-OB2222MCPA_C89629.pdf)
 * [3rd Gen Echo Dot FCC info](https://fccid.io/2AOAG-3668)
+* [Amazon Echo Dot or the Reverberating Secrets of IoT Devices](https://www.ccs.neu.edu/home/noubir/publications-local/GN2021.pdf)
 
 # Interface with Amazon Echo
 
@@ -69,15 +70,35 @@ After referencing the document containing the functions of the BGA connectors, w
 
 # Interface with Amazon Smart Plug
 
+Unfortunately due to time constraints, I was unable to perform any kind of interfacing with the Amazon Smart Plug. However, that did not stop me from making the most progress I could with the device. As it turns out, Amazon smart plugs are incredibly resilient, and they do not like to be opened up. We found this out the hard way in the lab, as it took us multiple sessions to make any significant progress with the device. We even tried tearing it apart with pliers, to no avail. We ended up resorting to taking a soldering iron cutting it open (in a very well ventilated environment), and this worked incredibly well. Here's a picture of the end result:
 
+![IMG_1761](https://user-images.githubusercontent.com/71239122/235038199-306f66fb-c567-4bb8-b2ce-5b23c77c6c17.jpg)
+
+Of the limited investigation that I did surrounding this device, I found that the only potential SOC for the device was located on the wireless antenna. Here's a low-quality image of the chip taken with the aid of a microscope:
+
+![IMG_1879](https://user-images.githubusercontent.com/71239122/235038452-575930c3-4e3f-4e77-b3be-2406c2eff69e.jpg)
+
+Despite the efforts put into tearing down this device, I found that my efforts for this project could have been better placed trying to extract information from the Echo Dot. However, learning the physical architecture of this device has certainly helped me to understand its operation to an extent.
 
 # Obtain data stored by Amazon
 
+When requesting my Echo and Alexa data from Amazon, I expected to be met with personal data that had been stored by the company, some of which would be questionable. What I did not expect was the quantity and quality of data that I was presented with. The resulting data came in a ZIP folder that was 250MB in size, and the folder contained over 2600 individual files. Most of these files can be found [here](https://github.com/JackLeonard802/CCC-412/tree/main/Alexa) (note that I have excluded the most personal data such as geolocation, audio files, etc.).
 
+The data that Amazon has collected and stored is borderline disturbing. The files in the folder that I downloaded are mostly CSVs with records containing timestamps dating back to the day that I first plugged in my device 3 years ago. Here are some examples of data that I discovered in these files:
 
-# Compile Findings
+* A record of every device ever associated with my Amazon account
+* Every SSID that my Echo Device has been connected to
+* Spotify account data
+* Email addresses associated with services used by the Echo, but in no way used by my Amazon account
+* Every action ever conducted within the Alexa app, down to the most mundane
+* Limited details of my mobile device
+* Geolocation data in coordinates. The error margin is 300 meters, however every set of coordinates was disturbingly accurate.
+* Audio recordings of everything I have ever said to the Echo (over 2500)
+* Transcripts of everything said to/by the Echo. Some entries do not contain the activation phrase ("Alexa")
+* Self-learning data
+* Energy usage of applicable connected devices
 
+Simply put, this is a lot of data that is probably unnecessary for Amazon to store. It frankly feels like a violation that this much data exists within Amazon's databases, and I am hard pressed to come up with any reasoning for why it would be stored (we'll get to that later).
 
-
-# Analyze results from hardware hacking
+# Analyze results
 
